@@ -1,0 +1,9 @@
+body{margin:0;font-family:-apple-system;background:#f2f2f7}
+header{text-align:center;padding:12px;background:white;font-weight:600}
+#lesson,#chat{padding:12px}
+.teacher,.user{padding:10px;border-radius:14px;margin:6px 0;max-width:85%}
+.teacher{background:white}
+.user{background:#007aff;color:white;margin-left:auto}
+.zh{color:#666;font-size:14px}
+#inputBar{display:flex;flex-wrap:wrap;gap:6px;padding:8px;background:white}
+input{flex:1;padding:8px}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>英语老师</title>
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#f2f2f7" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="英语老师" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header><span id="dayTitle">今日英语课</span></header>
+
+<div id="lesson"></div>
+<div id="chat"></div>
+
+<div id="inputBar">
+<button onclick="startVoiceInput()">🎤 说</button>
+<button onclick="speak(currentSentence)">▶️ 老师</button>
+<button onclick="startRecord()">🎙️ 录</button>
+<button onclick="stopRecord()">⏹️ 停</button>
+<button onclick="playRecord()">🔁 听我</button>
+<input id="text" placeholder="点 🎤 说英文…" />
+<button onclick="send()">发送</button>
+</div>
+
+<script src="storage.js"></script>
+<script src="speech.js"></script>
+<script src="listen.js"></script>
+<script src="record.js"></script>
+<script src="voice-input.js"></script>
+<script src="teacher.js"></script>
+</body>
+</html>
